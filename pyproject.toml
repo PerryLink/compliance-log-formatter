@@ -1,0 +1,37 @@
+[tool.poetry]
+name = "compliance-log-formatter"
+version = "0.1.0"
+description = "将日志格式化为符合等保三级审计要求的标准JSON"
+authors = ["PerryLink <novelnexusai@outlook.com>"]
+license = "Apache-2.0"
+readme = "README.md"
+homepage = "https://github.com/PerryLink/compliance-log-formatter"
+repository = "https://github.com/PerryLink/compliance-log-formatter"
+keywords = ["logging", "compliance", "audit", "security", "json"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+]
+
+[tool.poetry.dependencies]
+python = "^3.8"
+jsonschema = "^4.0.0"
+rich = "^13.0.0"
+click = "^8.0.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.0.0"
+pytest-cov = "^4.0.0"
+
+[tool.poetry.scripts]
+compliance-log-formatter = "compliance_log_formatter.cli:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
