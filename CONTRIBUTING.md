@@ -23,7 +23,7 @@ If you encounter a bug or have a feature request:
 
 ### Prerequisites
 
-- Python 3.8 or higher
+- Python 3.10 or higher
 - pip or Poetry for dependency management
 
 ### Setup Steps

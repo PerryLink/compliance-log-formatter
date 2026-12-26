@@ -1,8 +1,7 @@
 # compliance-log-formatter
 
-[![Python Version](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org/downloads/)
+[![Python Version](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/license-Apache%202.0-green.svg)](LICENSE)
-[![PyPI](https://img.shields.io/badge/pypi-v0.1.0-orange.svg)](https://pypi.org/project/compliance-log-formatter/)
 
 > Format logs into standardized JSON that meets "Level 3 Classified Protection" audit requirements
 
@@ -45,7 +44,7 @@ Operation completed
 #### Installation
 
 ```bash
-pip install compliance-log-formatter
+pip install git+https://github.com/PerryLink/compliance-log-formatter.git
 ```
 
 #### Basic Usage
@@ -144,7 +143,7 @@ compliance-log-formatter/
 
 ### Tech Stack
 
-- **Language**: Python 3.8+
+- **Language**: Python 3.10+
 - **Dependency Management**: Poetry
 - **Core Libraries**:
   - `logging` (Standard library)
@@ -227,7 +226,7 @@ Operation completed
 #### 安装
 
 ```bash
-pip install compliance-log-formatter
+pip install git+https://github.com/PerryLink/compliance-log-formatter.git
 ```
 
 #### 基本使用
@@ -326,7 +325,7 @@ compliance-log-formatter/
 
 ### 技术栈
 
-- **语言**: Python 3.8+
+- **语言**: Python 3.10+
 - **依赖管理**: Poetry
 - **核心库**:
   - `logging` (标准库)

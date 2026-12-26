@@ -8,19 +8,10 @@ readme = "README.md"
 homepage = "https://github.com/PerryLink/compliance-log-formatter"
 repository = "https://github.com/PerryLink/compliance-log-formatter"
 keywords = ["logging", "compliance", "audit", "security", "json"]
-classifiers = [
-    "Development Status :: 3 - Alpha",
-    "Intended Audience :: Developers",
-    "License :: OSI Approved :: Apache Software License",
-    "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.8",
-    "Programming Language :: Python :: 3.9",
-    "Programming Language :: Python :: 3.10",
-    "Programming Language :: Python :: 3.11",
-]
+classifiers = ["Development Status :: 3 - Alpha", "Intended Audience :: Developers", "License :: OSI Approved :: Apache Software License", "Programming Language :: Python :: 3", "Programming Language :: Python :: 3.10", "Programming Language :: Python :: 3.11"]
 
 [tool.poetry.dependencies]
-python = "^3.8"
+python = "^3.10"
 jsonschema = "^4.0.0"
 rich = "^13.0.0"
 click = "^8.0.0"
